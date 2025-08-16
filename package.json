@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/why-crypto-casino",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a why-crypto-casino",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/why-crypto-casino.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://bitcu.co/en/why-crypto-casino-revenues/"
+    },
+    "homepage": "https://bitcu.co/en/why-crypto-casino-revenues/"
+}
